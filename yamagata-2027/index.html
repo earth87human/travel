@@ -14,7 +14,7 @@
 
 <!--
   ============== 填寫說明 ==============
-  1. v0.1（2026-12-15）：依使用者的「日本.docx」寫入四天行程。
+  1. v0.1（2026-12-15）：依使用者的「日本.docx」寫入四天行程。v0.2（2026-12-15）：確認 6 人、機票已訂。
   2. 有 class="is-pending" 的卡片 / class="pending" 的文字 = 還沒決定 → 填好後把 class 拿掉。
   3. <span class="pending-badge">待補</span> 是提示標籤，填完整段後刪掉。
   4. 班次來源（2026-12-15 查）：山形機場官網（銀山溫泉巴士、空港シャトル）、山形交通官網（藏王線、藏王→仙台直達車）、JR 東日本 2026/12 時刻表、藏王溫泉滑雪場官網（票價、夜滑）。最上峽船班來自 watabi.org，官網日曆是嵌入式的，出發前再確認。
@@ -87,7 +87,7 @@
       <div class="meta-divider"></div>
       <div class="meta-block">
         <span class="meta-label">同行旅人</span>
-        <span class="meta-value">6 人（待確認）</span>
+        <span class="meta-value">6 人</span>
       </div>
     </div>
     <a href="#overview" class="hero-cta">
@@ -285,7 +285,7 @@
           <p class="day-route">桃園 ✈ 東京 ✈ 山形機場 ⇄ 銀山溫泉 → 山形車站</p>
           <div class="day-schedule">
             <div class="time-row"><span class="time">00:10</span><span class="event">桃園 T1 搭台灣虎航往東京。<strong>2/26（五）晚上就要到機場</strong></span></div>
-            <div class="time-row"><span class="time">轉機</span><span class="event">東京停留 3 小時 20 分，換日航國內線（J-AIR 營運）。兩家不同航空，行李能不能直掛、要不要換航廈，訂票前先問清楚</span></div>
+            <div class="time-row"><span class="time">轉機</span><span class="event">東京停留 3 小時 20 分，換日航國內線（J-AIR 營運）。兩家不同航空，行李能不能直掛、要不要換航廈，出發前先問清楚</span></div>
             <div class="time-row"><span class="time">08:15</span><span class="event">抵達山形機場，領行李</span></div>
             <div class="time-row"><span class="time">08:30</span><span class="event">寄放行李：機場 1F 投幣式置物櫃 ¥300（寬 35×高 50×深 40 cm）、¥400（寬 35×高 80×深 45 cm）。<strong>28 吋大箱放不下</strong>，官網也沒寫有人工寄放，出發前先問<span class="pending-badge">待確認</span></span></div>
             <div class="time-row highlight"><span class="time">09:40</span><span class="event">「おいしい山形空港観光バス」→ 銀山溫泉，花笠巴士，<strong>不用預約</strong>，單程 ¥2,000</span></div>
@@ -715,12 +715,12 @@
       </div>
       <div class="budget-row">
         <div class="b-item">去程機票</div>
-        <div class="b-detail">桃園 → 東京 → 山形，虎航＋日航（未訂，截圖票價）· 6 人 TWD 66,582</div>
+        <div class="b-detail">桃園 → 東京 → 山形，虎航＋日航（已訂，金額是訂票前的截圖票價）· 6 人 TWD 66,582</div>
         <div class="b-price">TWD 11,097 / 人</div>
       </div>
       <div class="budget-row">
         <div class="b-item">回程機票</div>
-        <div class="b-detail">仙台 → 桃園，虎航直飛（未訂，截圖票價）· 6 人約 TWD 61,860</div>
+        <div class="b-detail">仙台 → 桃園，虎航直飛（已訂，金額是訂票前的截圖票價）· 6 人約 TWD 61,860</div>
         <div class="b-price">TWD 10,310 / 人</div>
       </div>
       <div class="budget-row">
@@ -777,12 +777,21 @@
     </div>
 
     <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker">已完成</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">已買</span>
+          <h4>機票 · 6 人 ✓</h4>
+          <p>去程 2/27 桃園 00:10 → 山形 08:15（東京轉機），回程 3/2 仙台 19:40 → 桃園 23:00。</p>
+        </div>
+      </div>
+
       <div class="timeline-item urgent">
         <div class="timeline-marker">現在</div>
         <div class="timeline-body">
-          <span class="timeline-tag">未訂</span>
-          <h4>機票 · 去程 2/27、回程 3/2</h4>
-          <p>去程 00:10 桃園 → 08:15 山形（東京轉機），回程 19:40 仙台 → 23:00 桃園。訂之前先確認：東京轉機的行李能不能直掛，以及前段誤點、接不上日航時怎麼處理。</p>
+          <span class="timeline-tag">要問</span>
+          <h4>東京轉機</h4>
+          <p>問訂票的地方：行李能不能從桃園直掛到山形、要不要換航廈，以及前段虎航誤點、接不上日航時怎麼處理。</p>
         </div>
       </div>
 
@@ -874,7 +883,7 @@
       <div class="footer-bottom">
         <span>Crafted with care</span>
         <span class="footer-divider"></span>
-        <span>Itinerary v0.1 · 2026.12.15</span>
+        <span>Itinerary v0.2 · 2026.12.15</span>
       </div>
     </div>
   </div>
