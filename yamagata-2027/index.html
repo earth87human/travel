@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>山形・仙台｜銀山溫泉 × 最上峽 × 藏王 × 松島 — 四日三夜</title>
+<meta name="description" content="2027 山形・仙台旅行企劃 — 銀山溫泉、最上峽搭船、藏王滑雪泡湯、松島，四天三夜大眾運輸">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!--
+  ============== 填寫說明 ==============
+  1. v0.1（2026-12-15）：依使用者的「日本.docx」寫入四天行程。
+  2. 有 class="is-pending" 的卡片 / class="pending" 的文字 = 還沒決定 → 填好後把 class 拿掉。
+  3. <span class="pending-badge">待補</span> 是提示標籤，填完整段後刪掉。
+  4. 班次來源（2026-12-15 查）：山形機場官網（銀山溫泉巴士、空港シャトル）、山形交通官網（藏王線、藏王→仙台直達車）、JR 東日本 2026/12 時刻表、藏王溫泉滑雪場官網（票價、夜滑）。最上峽船班來自 watabi.org，官網日曆是嵌入式的，出發前再確認。
+  5. 圖片用 Unsplash（逐張看過地點才放），出處列在頁尾 credits。
+-->
+
+<!-- ============== LOADING ============== -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-text">YAMAGATA</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============== NAVIGATION ============== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">
+      <span class="logo-mark">Y</span>
+      <span class="logo-text">Yamagata Journey</span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="#overview">概覽</a></li>
+      <li><a href="#highlights">亮點</a></li>
+      <li><a href="#itinerary">行程</a></li>
+      <li><a href="#hotels">住宿</a></li>
+      <li><a href="#maps">地圖</a></li>
+      <li><a href="#food">美食</a></li>
+      <li><a href="#weather">天氣</a></li>
+      <li><a href="#notes">筆記</a></li>
+      <li><a href="#budget">預算</a></li>
+      <li><a href="#checklist">清單</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<header class="hero" id="top">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1755083108214-53ba08b9c4b8?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="藏王山上的樹冰，整棵樹被風雪包成巨大的雪怪，站在藍灰色的霧裡" class="hero-bg-img" onerror="this.style.display='none'">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="line"></span>
+      <span class="eyebrow-text">SNOW COUNTRY · 2027</span>
+      <span class="line"></span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-jp">山形仙台</span>
+      <span class="title-en">YAMAGATA</span>
+    </h1>
+    <p class="hero-subtitle">銀山溫泉 × 最上峽 × 藏王 × 松島</p>
+    <p class="hero-tagline">溫泉街、雪見船、夜滑、海灣 — 四天走一趟東北的冬天</p>
+    <div class="hero-meta">
+      <div class="meta-block">
+        <span class="meta-label">出發日期</span>
+        <span class="meta-value">2027.02.27</span>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="meta-block">
+        <span class="meta-label">返回日期</span>
+        <span class="meta-value">2027.03.02</span>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="meta-block">
+        <span class="meta-label">同行旅人</span>
+        <span class="meta-value">6 人（待確認）</span>
+      </div>
+    </div>
+    <a href="#overview" class="hero-cta">
+      <span>開啟旅程</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+  </div>
+  <div class="hero-corner-tl">山形空港<br>Yamagata Airport</div>
+  <div class="hero-corner-br">仙台空港<br>Sendai Airport</div>
+</header>
+
+<!-- ============== OVERVIEW ============== -->
+<section class="section section-overview" id="overview">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2 class="section-title">行程概覽</h2>
+      <p class="section-subtitle">An Overview of Your Journey</p>
+    </div>
+
+    <div class="overview-grid">
+      <div class="overview-text">
+        <p class="lead">山形進、仙台出，四天三夜，全程搭飛機、巴士和火車，不開車。</p>
+        <p>第一天早上到山形機場，行李寄放機場，直接搭巴士去銀山溫泉，傍晚回機場拿行李，住山形車站；第二天去最上峽搭船，下午四點上藏王，晚上滑雪、泡湯；第三天繼續滑雪，搭 16:30 直達車到仙台；第四天早上去松島，下午回仙台買伴手禮，傍晚去仙台機場搭機回家。</p>
+        <p>最要注意的是第二天：最上峽的火車一天只有幾班，錯過一班就趕不上下午四點的上山巴士。</p>
+      </div>
+      <div class="overview-stats">
+        <div class="stat" data-value="4">
+          <span class="stat-num" data-count="4">0</span>
+          <span class="stat-label">天三夜</span>
+        </div>
+        <div class="stat" data-value="3">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">個住宿點</span>
+        </div>
+        <div class="stat" data-value="2">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">個縣</span>
+        </div>
+        <div class="stat" data-value="6">
+          <span class="stat-num" data-count="6">0</span>
+          <span class="stat-label">位旅人</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="route-map">
+      <h3 class="route-title">旅程路線</h3>
+      <div class="route-timeline">
+        <div class="rt-item rt-air">
+          <div class="rt-rail"><span class="rt-marker rt-air-mk"></span></div>
+          <div class="rt-body">
+            <span class="rt-name">桃園 ✈ 東京 ✈ 山形</span>
+            <span class="rt-meta">DAY 1 · 00:10 → 08:15 · 東京轉機</span>
+          </div>
+        </div>
+        <div class="rt-item rt-leg">
+          <div class="rt-rail"></div>
+          <div class="rt-body"><span class="rt-leg-text">機場 ⇄ 銀山溫泉 直達巴士（單程 1 小時 15 分）→ 空港シャトル 38 分</span></div>
+        </div>
+        <div class="rt-item">
+          <div class="rt-rail"><span class="rt-marker">1</span></div>
+          <div class="rt-body">
+            <span class="rt-name">山形車站</span>
+            <span class="rt-meta">NIGHT 1 · 飯店待訂</span>
+          </div>
+        </div>
+        <div class="rt-item rt-leg">
+          <div class="rt-rail"></div>
+          <div class="rt-body"><span class="rt-leg-text">火車到古口 → 最上峽搭船 → 火車回山形 → 巴士上山 37 分</span></div>
+        </div>
+        <div class="rt-item">
+          <div class="rt-rail"><span class="rt-marker">2</span></div>
+          <div class="rt-body">
+            <span class="rt-name">藏王溫泉</span>
+            <span class="rt-meta">NIGHT 2 · 住宿待訂</span>
+          </div>
+        </div>
+        <div class="rt-item rt-leg">
+          <div class="rt-rail"></div>
+          <div class="rt-body"><span class="rt-leg-text">直達巴士 16:30 → 17:55</span></div>
+        </div>
+        <div class="rt-item">
+          <div class="rt-rail"><span class="rt-marker">3</span></div>
+          <div class="rt-body">
+            <span class="rt-name">仙台</span>
+            <span class="rt-meta">NIGHT 3 · 飯店待訂</span>
+          </div>
+        </div>
+        <div class="rt-item rt-leg">
+          <div class="rt-rail"></div>
+          <div class="rt-body"><span class="rt-leg-text">松島來回（JR 仙石線單程約 40 分）→ 機場鐵路約 27 分</span></div>
+        </div>
+        <div class="rt-item rt-air">
+          <div class="rt-rail"><span class="rt-marker rt-air-mk"></span></div>
+          <div class="rt-body">
+            <span class="rt-name">仙台 ✈ 桃園</span>
+            <span class="rt-meta">DAY 4 · 虎航 19:40 → 23:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="rt-total">
+        <span class="rt-total-label">已查到的巴士與船票（每人，不含 JR）</span>
+        <span class="rt-total-val">¥13,000</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== HIGHLIGHTS ============== -->
+<section class="section section-highlights" id="highlights">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-number">02</span>
+      <h2 class="section-title">旅程亮點</h2>
+      <p class="section-subtitle">Signature Experiences</p>
+    </div>
+
+    <div class="highlights-grid">
+      <article class="highlight-card">
+        <div class="highlight-img">
+          <img src="https://images.unsplash.com/photo-1785735966769-e0e0f65f83db?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="銀山溫泉：木造旅館沿著溪流兩岸排開，中間一座紅色小橋，屋頂和溪邊有積雪" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+        <div class="highlight-body">
+          <span class="highlight-tag">01 · 溫泉街</span>
+          <h3>銀山溫泉</h3>
+          <p>木造旅館沿著銀山川排開的溫泉街。從山形機場搭直達巴士，不用預約。</p>
+          <span class="highlight-meta">Day 1 · 10:55–16:45</span>
+        </div>
+      </article>
+
+      <article class="highlight-card">
+        <div class="highlight-img">
+          <img src="https://images.unsplash.com/photo-1646132792335-8cc4142a6c30?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="從最上川的船上看岸邊：雪地裡一座紅色鳥居，後面是從山壁流下的瀑布" style="object-position:center 68%" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+        <div class="highlight-body">
+          <span class="highlight-tag">02 · 雪見船</span>
+          <h3>最上峽芭蕉ライン</h3>
+          <p>從古口港順流到草薙港，約 1 小時。冬天是有玻璃窗和暖氣的屋形船。</p>
+          <span class="highlight-meta">Day 2 · 船票 ¥3,200</span>
+        </div>
+      </article>
+
+      <article class="highlight-card">
+        <div class="highlight-img">
+          <img src="https://images.unsplash.com/photo-1785735966771-1e7101bae6f4?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="藏王山頂被冰雪包住的樹冰，後面是深藍色的天空" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+        <div class="highlight-body">
+          <span class="highlight-tag">03 · 滑雪與泡湯</span>
+          <h3>藏王溫泉</h3>
+          <p>第二天晚上在上の台ゲレンデ練習夜滑，滑完泡湯；第三天再滑到下午。</p>
+          <span class="highlight-meta">Day 2 晚上 – Day 3</span>
+        </div>
+      </article>
+
+      <article class="highlight-card">
+        <div class="highlight-img">
+          <img src="https://images.unsplash.com/photo-1699638626802-3464918d57be?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="松島灣：兩艘白色觀光船停在岸邊，右邊是長滿松樹的小島" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+        <div class="highlight-body">
+          <span class="highlight-tag">04 · 海灣</span>
+          <h3>松島</h3>
+          <p>從仙台搭 JR 仙石線約 40 分。早上去，下午回仙台市區買伴手禮。</p>
+          <span class="highlight-meta">Day 4 · 早上</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== ITINERARY ============== -->
+<section class="section section-itinerary" id="itinerary">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2 class="section-title">每日行程</h2>
+      <p class="section-subtitle">Day-by-Day Itinerary</p>
+    </div>
+
+    <div class="itinerary-list">
+
+      <!-- DAY 1 -->
+      <article class="day-card" data-day="1">
+        <div class="day-meta">
+          <div class="day-date">
+            <span class="date-day">27</span>
+            <span class="date-month">FEB</span>
+            <span class="date-weekday">SAT</span>
+          </div>
+          <div class="day-tag">Day 01</div>
+        </div>
+        <div class="day-body">
+          <h3 class="day-title">抵達山形・銀山溫泉</h3>
+          <p class="day-route">桃園 ✈ 東京 ✈ 山形機場 ⇄ 銀山溫泉 → 山形車站</p>
+          <div class="day-schedule">
+            <div class="time-row"><span class="time">00:10</span><span class="event">桃園 T1 搭台灣虎航往東京。<strong>2/26（五）晚上就要到機場</strong></span></div>
+            <div class="time-row"><span class="time">轉機</span><span class="event">東京停留 3 小時 20 分，換日航國內線（J-AIR 營運）。兩家不同航空，行李能不能直掛、要不要換航廈，訂票前先問清楚</span></div>
+            <div class="time-row"><span class="time">08:15</span><span class="event">抵達山形機場，領行李</span></div>
+            <div class="time-row"><span class="time">08:30</span><span class="event">寄放行李：機場 1F 投幣式置物櫃 ¥300（寬 35×高 50×深 40 cm）、¥400（寬 35×高 80×深 45 cm）。<strong>28 吋大箱放不下</strong>，官網也沒寫有人工寄放，出發前先問<span class="pending-badge">待確認</span></span></div>
+            <div class="time-row highlight"><span class="time">09:40</span><span class="event">「おいしい山形空港観光バス」→ 銀山溫泉，花笠巴士，<strong>不用預約</strong>，單程 ¥2,000</span></div>
+            <div class="time-row highlight"><span class="time">10:55</span><span class="event">銀山溫泉散步、午餐<span class="pending-badge">午餐待選</span></span></div>
+            <div class="time-row highlight"><span class="time">16:45</span><span class="event">回程巴士 → 山形機場。<strong>這是最後一班</strong>，錯過就回不了機場拿行李</span></div>
+            <div class="time-row"><span class="time">18:00</span><span class="event">到機場拿行李。機場商店約 19:00–19:20 關</span></div>
+            <div class="time-row"><span class="time">18:50</span><span class="event">空港シャトル → 19:28 JR 山形站前。③ 番乘車處，¥1,300，不用預約。這是當天最後一班</span></div>
+            <div class="time-row"><span class="time">19:30</span><span class="event">山形車站飯店 Check-in、晚餐<span class="pending-badge">待補</span></span></div>
+          </div>
+          <p><strong>看不到夜景</strong>：這天日落約 17:26，16:45 的巴士在天黑前就開了。</p>
+          <div class="day-tags">
+            <span class="tag">銀山溫泉</span><span class="tag">直達巴士</span><span class="tag">山形車站</span>
+          </div>
+        </div>
+        <div class="day-image">
+          <img src="https://images.unsplash.com/photo-1556605299-95e23006f85d?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="下雪的銀山溫泉：溪流兩岸是木造旅館，橋上和屋頂都積著雪，街燈亮著" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+      </article>
+
+      <!-- DAY 2 -->
+      <article class="day-card reverse" data-day="2">
+        <div class="day-meta">
+          <div class="day-date">
+            <span class="date-day">28</span>
+            <span class="date-month">FEB</span>
+            <span class="date-weekday">SUN</span>
+          </div>
+          <div class="day-tag">Day 02</div>
+        </div>
+        <div class="day-body">
+          <h3 class="day-title">最上峽搭船・藏王夜滑・泡湯</h3>
+          <p class="day-route">山形 → 新庄 → 古口 → 最上峽 → 山形 → 藏王溫泉</p>
+          <div class="day-schedule">
+            <div class="time-row"><span class="time">09:30</span><span class="event">飯店退房，大行李寄放在飯店或車站。<strong>16:04 回到山形、16:20 就要上車</strong>，寄放的地方要離巴士站近</span></div>
+            <div class="time-row"><span class="time">09:55</span><span class="event">山形新幹線つばさ → 10:46 新庄</span></div>
+            <div class="time-row"><span class="time">11:14</span><span class="event">JR 陸羽西線 → 11:33 古口，走 7–8 分到古口港「戸沢藩船番所」，在這裡等船、吃午餐<span class="pending-badge">午餐待選</span></span></div>
+            <div class="time-row highlight"><span class="time">12:50</span><span class="event">最上峽芭蕉ライン開船，約 1 小時到草薙港。大人 ¥3,200，可以現場買。定期船有暖氣，<strong>沒有暖桌</strong>（暖桌船要包船）</span></div>
+            <div class="time-row"><span class="time">14:05</span><span class="event">下船後等約 15 分，搭路線巴士回 JR 古口站（約 14:25 到），¥500 付現</span></div>
+            <div class="time-row"><span class="time">14:46</span><span class="event">JR 陸羽西線 → 15:01 新庄</span></div>
+            <div class="time-row"><span class="time">15:17</span><span class="event">山形新幹線つばさ → 16:04 山形</span></div>
+            <div class="time-row highlight"><span class="time">16:20</span><span class="event">山交巴士（山形駅前 1 番）→ 16:57 藏王溫泉巴士總站。¥1,200，不用預約，坐滿就不能上。下一班 17:40，末班 18:55</span></div>
+            <div class="time-row"><span class="time">17:00</span><span class="event">藏王溫泉 Check-in、晚餐<span class="pending-badge">待補</span></span></div>
+            <div class="time-row highlight"><span class="time">18:30</span><span class="event">夜滑練習：上の台ゲレンデ 17:00–21:00，夜滑券大人 ¥3,000。<strong>2/28 是每天開放的最後一晚</strong></span></div>
+            <div class="time-row"><span class="time">21:00</span><span class="event">泡湯</span></div>
+          </div>
+          <p><strong>改搭 10:50 那班船？</strong>山形 06:59 出發、古口 08:30 到，要等兩個多小時；下船後 12:31 的火車很趕，趕不上就一樣是 14:46。所以先排 12:50。</p>
+          <p><strong>停航</strong>：風大、水位高或能見度差時會停航或改路線，當天早上打 0233-72-2001 確認。</p>
+          <div class="day-tags">
+            <span class="tag">最上峽</span><span class="tag">雪見船</span><span class="tag">藏王溫泉</span><span class="tag">夜滑</span><span class="tag">泡湯</span>
+          </div>
+        </div>
+        <div class="day-image">
+          <img src="https://images.unsplash.com/photo-1707327085493-9a66d45d42d2?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="藏王溫泉街的傍晚：木屋屋頂蓋著厚厚的雪，雪地上有一排腳印" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+      </article>
+
+      <!-- DAY 3 -->
+      <article class="day-card" data-day="3">
+        <div class="day-meta">
+          <div class="day-date">
+            <span class="date-day">01</span>
+            <span class="date-month">MAR</span>
+            <span class="date-weekday">MON</span>
+          </div>
+          <div class="day-tag">Day 03</div>
+        </div>
+        <div class="day-body">
+          <h3 class="day-title">藏王滑雪・移動到仙台</h3>
+          <p class="day-route">藏王溫泉 → 仙台</p>
+          <div class="day-schedule">
+            <div class="time-row highlight"><span class="time">08:30</span><span class="event">纜車、吊椅開始營運（到 17:00）。一日券大人 ¥8,000，4 小時券 ¥6,600</span></div>
+            <div class="time-row"><span class="time">12:00</span><span class="event">午餐<span class="pending-badge">待選</span></span></div>
+            <div class="time-row"><span class="time">15:30</span><span class="event">收雪具、換衣服、拿行李</span></div>
+            <div class="time-row highlight"><span class="time">16:30</span><span class="event">直達巴士（藏王溫泉巴士總站）→ 17:55 仙台站東口。<strong>要預約</strong>，¥2,800，當天 12:00 前都能訂。前後班次 15:30、17:30</span></div>
+            <div class="time-row"><span class="time">18:15</span><span class="event">仙台飯店 Check-in、晚餐<span class="pending-badge">待補</span></span></div>
+          </div>
+          <div class="day-tags">
+            <span class="tag">藏王滑雪</span><span class="tag">直達巴士</span><span class="tag">仙台</span>
+          </div>
+        </div>
+        <div class="day-image">
+          <img src="https://images.unsplash.com/photo-1694155010895-9a5b1b0cf3d7?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="藏王滑雪場寬闊的雪坡，一個滑雪的人正往下滑，後面是樹林" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+      </article>
+
+      <!-- DAY 4 -->
+      <article class="day-card reverse" data-day="4">
+        <div class="day-meta">
+          <div class="day-date">
+            <span class="date-day">02</span>
+            <span class="date-month">MAR</span>
+            <span class="date-weekday">TUE</span>
+          </div>
+          <div class="day-tag">Day 04</div>
+        </div>
+        <div class="day-body">
+          <h3 class="day-title">松島・仙台買伴手禮・返台</h3>
+          <p class="day-route">仙台 ⇄ 松島 → 仙台機場 ✈ 桃園</p>
+          <div class="day-schedule">
+            <div class="time-row"><span class="time">08:40</span><span class="event">飯店退房，行李寄放飯店或仙台站</span></div>
+            <div class="time-row"><span class="time">09:00</span><span class="event">JR 仙石線 → 09:39 松島海岸站</span></div>
+            <div class="time-row highlight"><span class="time">09:40</span><span class="event">松島<span class="pending-badge">景點、觀光船待選</span></span></div>
+            <div class="time-row highlight"><span class="time">下午</span><span class="event">回仙台市區，採買伴手禮<span class="pending-badge">回程班次待定</span></span></div>
+            <div class="time-row"><span class="time">16:50</span><span class="event">仙台空港鐵道 → 17:17 仙台機場。<strong>17:00 整沒有車</strong>，下一班是 17:21 → 17:47</span></div>
+            <div class="time-row"><span class="time">19:40</span><span class="event">仙台機場搭台灣虎航</span></div>
+            <div class="time-row"><span class="time">23:00</span><span class="event">抵達桃園 T1</span></div>
+          </div>
+          <div class="day-tags">
+            <span class="tag">松島</span><span class="tag">伴手禮</span><span class="tag">仙台機場</span><span class="tag">返台</span>
+          </div>
+        </div>
+        <div class="day-image">
+          <img src="https://images.unsplash.com/photo-1699638802586-9b024df0ded4?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="松島海岸：岩岸前一片平靜的海灣，對面小島長滿松樹，遠處有一艘白色觀光船" onerror="this.parentElement.classList.add('no-img')">
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== HOTELS ============== -->
+<section class="section section-hotels" id="hotels">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2 class="section-title">住宿</h2>
+      <p class="section-subtitle">Accommodations</p>
+    </div>
+
+    <div class="hotels-grid">
+      <article class="hotel-card">
+        <div class="hotel-img">
+          <img src="https://images.unsplash.com/photo-1546954892-64c1c0aed544?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="山形市山寺的冬天：山谷裡的村落和鐵路都蓋著雪，後面是連綿的雪山" onerror="this.parentElement.classList.add('no-img')">
+          <div class="hotel-night">Night 01</div>
+          <div class="hotel-badge">未訂</div>
+        </div>
+        <div class="hotel-body">
+          <span class="hotel-loc">YAMAGATA · 山形車站</span>
+          <h3 class="pending">山形車站飯店 待訂</h3>
+          <p class="hotel-desc">第一晚 19:30 左右才到，隔天早上搭火車去最上峽。</p>
+          <ul class="hotel-features">
+            <li>★ 選走路就到車站的，最好在東口（藏王巴士在山形駅前 1 番上車）</li><li>★ 退房後能寄放行李到下午四點</li>
+          </ul>
+          <div class="hotel-meta">
+            <span><strong>入住</strong> 2/27（六）· 退房 2/28（日）</span>
+            <span class="pending"><strong>房型</strong> 待補 · 6 人</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="hotel-card featured">
+        <div class="hotel-img">
+          <img src="https://images.unsplash.com/photo-1613959184547-f3cf0aa79c39?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="藏王溫泉小旅館的一角：藍白布簾上畫著藏王系傳統木芥子娃娃" onerror="this.parentElement.classList.add('no-img')">
+          <div class="hotel-night">Night 02</div>
+          <div class="hotel-badge">未訂</div>
+        </div>
+        <div class="hotel-body">
+          <span class="hotel-loc">ZAO ONSEN · 藏王溫泉</span>
+          <h3 class="pending">藏王溫泉住宿 待訂</h3>
+          <p class="hotel-desc">晚上夜滑、泡湯，隔天繼續滑雪。</p>
+          <ul class="hotel-features">
+            <li>★ 離上の台ゲレンデ近的，夜滑比較方便</li><li>★ 16:57 才到，含晚餐的方案要先問最晚幾點入住</li><li>★ 退房後能寄放行李、換衣服</li>
+          </ul>
+          <div class="hotel-meta">
+            <span><strong>入住</strong> 2/28（日）· 退房 3/1（一）</span>
+            <span class="pending"><strong>房型</strong> 待補 · 6 人</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="hotel-card">
+        <div class="hotel-img">
+          <img src="https://images.unsplash.com/photo-1701389469145-ad50d5704cc0?auto=format&amp;fit=crop&amp;w=1280&amp;h=900&amp;q=80" alt="從高處俯瞰仙台市區，筆直的大馬路穿過大樓，遠方是太平洋" onerror="this.parentElement.classList.add('no-img')">
+          <div class="hotel-night">Night 03</div>
+          <div class="hotel-badge">未訂</div>
+        </div>
+        <div class="hotel-body">
+          <span class="hotel-loc">SENDAI · 仙台</span>
+          <h3 class="pending">仙台飯店 待訂</h3>
+          <p class="hotel-desc">直達巴士停在仙台站東口，隔天去松島、去機場也都從仙台站搭車。</p>
+          <ul class="hotel-features">
+            <li>★ 選仙台站走路到得了的</li><li>★ 退房後能寄放行李到傍晚</li>
+          </ul>
+          <div class="hotel-meta">
+            <span><strong>入住</strong> 3/1（一）· 退房 3/2（二）</span>
+            <span class="pending"><strong>房型</strong> 待補 · 6 人</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== MAPS ============== -->
+<section class="section section-maps" id="maps">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-number">05</span>
+      <h2 class="section-title">旅程地圖</h2>
+      <p class="section-subtitle">Journey Locations</p>
+    </div>
+
+    <p class="maps-intro">從山形機場到仙台機場，照順序的停靠點。</p>
+
+    <div class="maps-grid">
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=山形空港&t=&z=13&ie=UTF8&iwloc=&output=embed" title="山形機場 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">Day 1 · 起點</span>
+          <h4>山形機場</h4>
+          <p>1F 有投幣式置物櫃。往銀山溫泉的巴士、往山形站的空港シャトル都在航廈正面玄關前。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=銀山温泉&t=&z=15&ie=UTF8&iwloc=&output=embed" title="銀山溫泉 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">Day 1 · 溫泉街</span>
+          <h4>銀山溫泉</h4>
+          <p>巴士 10:55 到、16:45 離開。回程最後一班，提早去排隊。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=山形駅&t=&z=15&ie=UTF8&iwloc=&output=embed" title="JR 山形站 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">NIGHT 1 · 山形</span>
+          <h4>JR 山形站</h4>
+          <p>つばさ、往藏王的山交巴士（山形駅前 1 番）都在這裡。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=戸沢藩船番所&t=&z=13&ie=UTF8&iwloc=&output=embed" title="古口港（戸沢藩船番所） 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">Day 2 · 搭船</span>
+          <h4>古口港（戸沢藩船番所）</h4>
+          <p>山形縣最上郡戶澤村古口 86-1。JR 古口站走 7–8 分。電話 0233-72-2001。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=蔵王温泉バスターミナル&t=&z=14&ie=UTF8&iwloc=&output=embed" title="藏王溫泉巴士總站 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">NIGHT 2 · 藏王</span>
+          <h4>藏王溫泉巴士總站</h4>
+          <p>從山形站來、往仙台的直達車，都在這裡上下車。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=仙台駅東口&t=&z=15&ie=UTF8&iwloc=&output=embed" title="仙台站東口 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">NIGHT 3 · 仙台</span>
+          <h4>仙台站東口</h4>
+          <p>藏王直達巴士的下車處。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=松島海岸駅&t=&z=14&ie=UTF8&iwloc=&output=embed" title="松島海岸站 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">Day 4 · 早上</span>
+          <h4>松島海岸站</h4>
+          <p>JR 仙石線，從仙台約 40 分。</p>
+        </div>
+      </article>
+
+      <article class="map-card">
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=仙台空港&t=&z=12&ie=UTF8&iwloc=&output=embed" title="仙台機場 地圖" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="map-info">
+          <span class="map-tag">Day 4 · 終點</span>
+          <h4>仙台機場</h4>
+          <p>從仙台站搭仙台空港鐵道約 27 分。</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOD ============== -->
+<section class="section section-food" id="food">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-number">06</span>
+      <h2 class="section-title">美食</h2>
+      <p class="section-subtitle">Culinary Journey</p>
+    </div>
+
+    <p class="food-intro">餐廳還沒選，先放當地常見的料理當候選，決定後再換成店名。</p>
+
+    <div class="food-gallery">
+      <div class="food-item food-large">
+        <img src="https://images.unsplash.com/photo-1785735364389-43f26185f2cd?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="白盤上幾片炭烤厚切牛舌，旁邊是高麗菜漬物" onerror="this.parentElement.classList.add('no-img')">
+        <div class="food-info">
+          <span class="food-day">Day 3 晚餐 · 仙台</span>
+          <h4>牛舌 <span class="pending-badge">候選 · 店家待選</span></h4>
+          <p>到仙台約 17:55，晚餐在仙台站附近吃。</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <img src="https://images.unsplash.com/photo-1663870158409-2d3c78ba0a9f?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="長木盒裝的蕎麥麵，兩旁擺著天婦羅和沾麵汁的小碗" onerror="this.parentElement.classList.add('no-img')">
+        <div class="food-info">
+          <span class="food-day">Day 1 或 Day 2 午餐 · 山形</span>
+          <h4>蕎麥麵 <span class="pending-badge">候選</span></h4>
+          <p>Day 2 在船番所等船時有一個多小時可以吃午餐。</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <img src="https://images.unsplash.com/photo-1697289318826-c3b456196f1c?auto=format&amp;fit=crop&amp;w=1280&amp;q=80" alt="仙台站前的拱廊商店街入口，行人在大馬路口等紅綠燈" onerror="this.parentElement.classList.add('no-img')">
+        <div class="food-info">
+          <span class="food-day">Day 4 下午 · 仙台</span>
+          <h4>伴手禮 <span class="pending-badge">清單待補</span></h4>
+          <p>從松島回來後在仙台市區買，16:50 前回到仙台站搭車。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WEATHER ============== -->
+<section class="section section-weather" id="weather">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-number">07</span>
+      <h2 class="section-title">天氣</h2>
+      <p class="section-subtitle">Weather</p>
+    </div>
+
+    <p class="weather-intro">日落：2/27 銀山溫泉約 17:26、2/28 藏王約 17:28、3/2 松島約 17:27。</p>
+
+    <div class="weather-chart-wrap">
+      <div class="pending-box">每日溫度預報 待補（出發前一週再填）</div>
+    </div>
+
+    <p class="weather-foot">銀山溫泉、最上峽、藏王這時候都還有積雪。大雪或強風時，巴士、火車、船和纜車都可能停駛。</p>
+  </div>
+</section>
+
+<!-- ============== NOTES ============== -->
+<section class="section section-notes" id="notes">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">08</span>
+      <h2 class="section-title">旅人筆記</h2>
+      <p class="section-subtitle">Practical Tips</p>
+    </div>
+
+    <div class="culture-grid">
+      <div class="note-card">
+        <div class="note-icon">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M4 11h16"/><circle cx="8" cy="19" r="1.4"/><circle cx="16" cy="19" r="1.4"/></svg>
+        </div>
+        <h3>巴士班次</h3>
+        <p>2026/12 查到的冬季班次，出發前再看一次。</p>
+        <ul class="note-list">
+          <li><strong>機場 → 銀山溫泉</strong> 09:40、15:20</li><li><strong>銀山溫泉 → 機場</strong> 11:10、16:45</li><li><strong>山形站 → 藏王</strong> 14:20、15:20、16:20、17:40、18:55</li><li><strong>藏王 → 仙台站東口</strong> 15:30、16:30、17:30（10:30 只開週末和假日）</li>
+        </ul>
+      </div>
+
+      <div class="note-card">
+        <div class="note-icon">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M3.5 7l17 10M20.5 7l-17 10"/></svg>
+        </div>
+        <h3>滑雪</h3>
+        <p>3/1 起換成一般票價，比 2/28 便宜。</p>
+        <ul class="note-list">
+          <li><strong>2/28 夜滑券</strong> 大人 ¥3,000，上の台ゲレンデ 17:00–21:00</li><li><strong>3/1 一日券</strong> 大人 ¥8,000；4 小時券 ¥6,600</li><li><span class="pending">雪具、雪衣租借 待補</span></li><li><span class="pending">要不要請教練 待決定</span></li>
+        </ul>
+      </div>
+
+      <div class="note-card">
+        <div class="note-icon">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="8" width="12" height="13" rx="2"/><path d="M9 8V4h6v4M10 12v5M14 12v5"/></svg>
+        </div>
+        <h3>行李</h3>
+        <p>每晚換地方住，行李要寄放四次。</p>
+        <ul class="note-list">
+          <li><strong>Day 1</strong> 山形機場（大箱放不進置物櫃，要先問）</li><li><strong>Day 2</strong> 山形的飯店或車站</li><li><strong>Day 3</strong> 藏王的住宿</li><li><strong>Day 4</strong> 仙台的飯店或車站</li><li>箱子小一點、一人一個登機箱會輕鬆很多</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== BUDGET ============== -->
+<section class="section section-budget" id="budget">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-number">09</span>
+      <h2 class="section-title">預算</h2>
+      <p class="section-subtitle">Budget Breakdown</p>
+    </div>
+
+    <div class="budget-summary">
+      <div class="budget-headline">
+        <span class="budget-label pending">總預算（6 人）</span>
+        <span class="budget-value pending">待補</span>
+        <span class="budget-per pending">平均每人 待補</span>
+      </div>
+    </div>
+
+    <div class="budget-table">
+      <div class="budget-row budget-head">
+        <div class="b-item">項目</div>
+        <div class="b-detail">說明</div>
+        <div class="b-price">金額</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">去程機票</div>
+        <div class="b-detail">桃園 → 東京 → 山形，虎航＋日航（未訂，截圖票價）· 6 人 TWD 66,582</div>
+        <div class="b-price">TWD 11,097 / 人</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">回程機票</div>
+        <div class="b-detail">仙台 → 桃園，虎航直飛（未訂，截圖票價）· 6 人約 TWD 61,860</div>
+        <div class="b-price">TWD 10,310 / 人</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">巴士與船</div>
+        <div class="b-detail">銀山溫泉巴士 ¥2,000×2 · 空港シャトル ¥1,300 · 最上峽船 ¥3,200＋巴士 ¥500 · 藏王巴士 ¥1,200 · 仙台直達車 ¥2,800</div>
+        <div class="b-price">¥13,000 / 人</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">滑雪票</div>
+        <div class="b-detail">夜滑券 ¥3,000 · 一日券 ¥8,000（4 小時券 ¥6,600）</div>
+        <div class="b-price">¥11,000 / 人</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">JR</div>
+        <div class="b-detail">山形 ⇄ 古口 · 仙台 ⇄ 松島海岸 · 仙台 → 仙台機場</div>
+        <div class="b-price pending">待補</div>
+      </div>
+      <div class="budget-row featured">
+        <div class="b-item">住宿</div>
+        <div class="b-detail">山形 1 晚 · 藏王溫泉 1 晚 · 仙台 1 晚</div>
+        <div class="b-price pending">待補</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">雪具租借</div>
+        <div class="b-detail">雪板、雪鞋、雪衣</div>
+        <div class="b-price pending">待補</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">餐食</div>
+        <div class="b-detail">待補</div>
+        <div class="b-price pending">待補</div>
+      </div>
+      <div class="budget-row">
+        <div class="b-item">旅遊保險</div>
+        <div class="b-detail">待補</div>
+        <div class="b-price pending">待補</div>
+      </div>
+      <div class="budget-row budget-total">
+        <div class="b-item">總計</div>
+        <div class="b-detail">不含個人購物</div>
+        <div class="b-price pending">待補</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CHECKLIST ============== -->
+<section class="section section-checklist" id="checklist">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">10</span>
+      <h2 class="section-title">預訂行動清單</h2>
+      <p class="section-subtitle">Booking Action Timeline</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item urgent">
+        <div class="timeline-marker">現在</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">未訂</span>
+          <h4>機票 · 去程 2/27、回程 3/2</h4>
+          <p>去程 00:10 桃園 → 08:15 山形（東京轉機），回程 19:40 仙台 → 23:00 桃園。訂之前先確認：東京轉機的行李能不能直掛，以及前段誤點、接不上日航時怎麼處理。</p>
+        </div>
+      </div>
+
+      <div class="timeline-item urgent">
+        <div class="timeline-marker">現在</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">未訂</span>
+          <h4>三晚住宿</h4>
+          <p>2/27 山形車站、2/28 藏王溫泉、3/1 仙台，各 6 人。藏王溫泉先訂。</p>
+        </div>
+      </div>
+
+      <div class="timeline-item urgent">
+        <div class="timeline-marker">現在</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">要問</span>
+          <h4>山形機場能不能寄放大行李</h4>
+          <p>置物櫃最大只有寬 35×高 80×深 45 cm。放不下的話，第一天的安排要改。</p>
+          <a href="https://www.yamagata-airport.co.jp/floormap/coinlocker.html" target="_blank" rel="noopener" class="timeline-link">機場置物櫃 →</a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker">2/1</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">未訂</span>
+          <h4>藏王 → 仙台直達巴士 · 3/1 16:30</h4>
+          <p>乘車日一個月前的 9:00 開始預約，6 個座位。網路訂或打宮城交通 022-261-5333（9:00–19:00）。</p>
+          <a href="https://www.yamagatakotsu.jp/highwaybus/post-9.html" target="_blank" rel="noopener" class="timeline-link">山形交通 仙台～山形藏王 →</a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker">2/20</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">確認</span>
+          <h4>銀山溫泉冬季管制</h4>
+          <p>今年管制期間預定 12/19–3/7，當天來回的人可能要在大正ろまん館換接駁車。問花笠巴士 0237-22-2206：2/27 機場來的巴士會不會直接開到溫泉街。</p>
+          <a href="https://www.yamagata-airport.co.jp/cms/obanazawa-access/" target="_blank" rel="noopener" class="timeline-link">機場 ⇄ 銀山溫泉巴士 →</a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker">2/20</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">確認</span>
+          <h4>最上峽船班 · 2/28 12:50</h4>
+          <p>看官網日曆確認 12:50 有開。網路預約便宜 ¥100，乘船 3 天前截止。問題打 0233-72-2001。</p>
+          <a href="https://www.blf.co.jp/" target="_blank" rel="noopener" class="timeline-link">最上峽芭蕉ライン →</a>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker">2/20</div>
+        <div class="timeline-body">
+          <span class="timeline-tag">確認</span>
+          <h4>夜滑與火車</h4>
+          <p>雪況不好時夜滑會停。JR 陸羽西線、山形新幹線大雪時可能停駛，前一天看運行情報。</p>
+          <a href="https://zaomountainresort.com/ski/" target="_blank" rel="noopener" class="timeline-link">藏王溫泉滑雪場 →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-mark">Y</span>
+        <span class="footer-name">Yamagata Journey</span>
+      </div>
+      <p class="footer-message">
+        山形進、仙台出。<br>
+        四天，走一趟東北的冬天。
+      </p>
+      <div class="footer-coordinates">
+        <span>2027 · FEBRUARY – MARCH</span>
+        <span>·</span>
+        <span>YAMAGATA · MIYAGI</span>
+        <span>·</span>
+        <span>SNOW COUNTRY</span>
+      </div>
+      <p class="credits">
+        照片來源 Unsplash：<a href="https://unsplash.com/photos/SftKqJXwsUI" target="_blank" rel="noopener">藏王樹冰</a> © pen_ash／<a href="https://unsplash.com/photos/CZpW_-uMmn4" target="_blank" rel="noopener">銀山溫泉紅橋</a> © Zion C／<a href="https://unsplash.com/photos/4ufgy4X6bPQ" target="_blank" rel="noopener">冬天的最上川</a> © Shino Nakamura／<a href="https://unsplash.com/photos/7tCF8QSZH2Y" target="_blank" rel="noopener">藏王山頂樹冰</a> © Zion C／<a href="https://unsplash.com/photos/KP4xJnqDurs" target="_blank" rel="noopener">松島灣觀光船</a> © Chuck Eugene／<a href="https://unsplash.com/photos/au0ZPaK5Nic" target="_blank" rel="noopener">下雪的銀山溫泉</a> © Pony Chang／<a href="https://unsplash.com/photos/ssXY5Req6vU" target="_blank" rel="noopener">藏王溫泉街的雪</a> © hyun kim／<a href="https://unsplash.com/photos/lEf0M6f3JDU" target="_blank" rel="noopener">藏王滑雪場</a> © Zion C／<a href="https://unsplash.com/photos/nYNVWr4BD0o" target="_blank" rel="noopener">松島海岸</a> © Chuck Eugene／<a href="https://unsplash.com/photos/iEkm59PNqxs" target="_blank" rel="noopener">山形市山寺雪景</a> © Sam Lee／<a href="https://unsplash.com/photos/VKhvpeQ5m3g" target="_blank" rel="noopener">藏王溫泉小旅館</a> © Susann Schuster／<a href="https://unsplash.com/photos/_u9AHHt93_o" target="_blank" rel="noopener">俯瞰仙台市區</a> © Tuan P.／<a href="https://unsplash.com/photos/MPZ3gQ0HWNM" target="_blank" rel="noopener">炭烤牛舌</a> © Zion C／<a href="https://unsplash.com/photos/hKAReouEJM8" target="_blank" rel="noopener">蕎麥麵與天婦羅</a> © Yosuke Ota／<a href="https://unsplash.com/photos/TCdZ4gKlOw8" target="_blank" rel="noopener">仙台站前商店街</a> © Nichika Sakurai
+      </p>
+      <div class="footer-bottom">
+        <span>Crafted with care</span>
+        <span class="footer-divider"></span>
+        <span>Itinerary v0.1 · 2026.12.15</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
